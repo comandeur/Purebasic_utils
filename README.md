@@ -1,2 +1,2 @@
 # Purebasic_utils
-Utilities for purabasic
+Utilities for purebasic
