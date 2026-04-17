@@ -3,7 +3,7 @@ Utilities for purebasic
 
 Occlusion.pbi example:
 
-'''purebasic
+```purebasic
 
 IncludeFile "Occlusion.pbi"
 
@@ -20,4 +20,4 @@ Repeat
   FlipBuffers()
 Until KeyboardPushed(#PB_Key_Escape)
 
-'''
+```
